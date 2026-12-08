@@ -1,0 +1,9 @@
+numpy
+pandas
+scipy
+scikit-learn
+statsmodels
+xgboost
+tslearn
+pycatch22
+ollama
